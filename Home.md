@@ -1,4 +1,3 @@
-Welcome to the ReclamacaoAnatel wiki!
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Reclamações Anatel — Dashboard de Qualidade de Atendimento</h1>
@@ -31,6 +30,8 @@ Metodologia | Como cada número é calculado e quais são as limitações.
 <h2>Índice da wiki</h2>
 <ul>
 <li>[[Arquitetura e fluxo de dados]]</li>
+<li>[[Decisões técnicas]]</li>
+<li>[[Runbook de operação]]</li>
 </ul>
 <h2>Créditos e licença</h2>
 <p>Criado por <strong>Rodrigo Aiosa</strong>, da <strong>Sky Data Solution</strong>.
@@ -74,6 +75,8 @@ A Anatel não publica todos os dias, por isso a data de abertura costuma ficar a
 ## Índice da wiki
 
 - [[Arquitetura e fluxo de dados]]
+- [[Decisões técnicas]]
+- [[Runbook de operação]]
 
 ## Créditos e licença
 
